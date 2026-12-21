@@ -26,35 +26,8 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </div>
 
----
 
-### 📊 Minhas Estatísticas
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
 
----
-
-###  Meus Commits
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
----
-
-###  Portfólio de IA (Projetos em Destaque)
-| Projeto | Descrição | Tecnologias | Status |
-|---|---|---|---|
-| **[NeuroVision API](#)** | API robusta de reconhecimento facial e análise de emoções em tempo real usando câmeras web. | Python, OpenCV, TensorFlow | 🟢 Concluído |
-| **[ChatBot NLP Customizado](#)** | Fine-tuning de um LLM open-source para atuar como assistente de suporte técnico. | PyTorch, HuggingFace | 🟡 Em dev |
-| **[Predictive Stock AI](#)** | Modelo preditivo usando LSTMs para prever tendências do mercado financeiro e cripto. | Python, Pandas, Keras | 🟢 Concluído |
-
----
 
 ### 📫 Como me encontrar
 <div align="center">
